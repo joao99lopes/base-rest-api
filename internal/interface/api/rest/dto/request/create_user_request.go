@@ -1,6 +1,6 @@
 package request
 
-import "base-rest-app/internal/application/command"
+import "base-rest-api/internal/application/command"
 
 type CreateUserRequest struct {
 	IdempotencyKey string `json:"idempotency_key"`

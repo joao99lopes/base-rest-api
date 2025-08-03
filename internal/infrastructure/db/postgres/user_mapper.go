@@ -1,7 +1,7 @@
 package postgres
 
 import (
-	"base-rest-app/internal/domain/entities"
+	"base-rest-api/internal/domain/entities"
 )
 
 // toDBUser maps domain User entity to DB persistence model.

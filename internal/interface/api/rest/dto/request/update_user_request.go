@@ -1,7 +1,7 @@
 package request
 
 import (
-	"base-rest-app/internal/application/command"
+	"base-rest-api/internal/application/command"
 
 	"github.com/google/uuid"
 )

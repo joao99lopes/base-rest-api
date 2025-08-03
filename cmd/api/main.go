@@ -3,9 +3,9 @@ package main
 import (
 	"log"
 
-	"base-rest-app/internal/application/services"
-	postgres2 "base-rest-app/internal/infrastructure/db/postgres"
-	"base-rest-app/internal/interface/api/rest"
+	"base-rest-api/internal/application/services"
+	postgres2 "base-rest-api/internal/infrastructure/db/postgres"
+	"base-rest-api/internal/interface/api/rest"
 
 	_ "github.com/jinzhu/gorm/dialects/postgres"
 	"github.com/labstack/echo/v4"

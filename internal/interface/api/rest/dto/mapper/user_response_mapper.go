@@ -1,8 +1,8 @@
 package mapper
 
 import (
-	"base-rest-app/internal/application/common"
-	"base-rest-app/internal/interface/api/rest/dto/response"
+	"base-rest-api/internal/application/common"
+	"base-rest-api/internal/interface/api/rest/dto/response"
 )
 
 func ToUserResponse(product *common.UserResult) *response.UserResponse {

@@ -1,6 +1,6 @@
 package command
 
-import "base-rest-app/internal/application/common"
+import "base-rest-api/internal/application/common"
 
 type CreateUserCommand struct {
 	IdempotencyKey string

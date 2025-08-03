@@ -1,7 +1,7 @@
 package repositories
 
 import (
-	"base-rest-app/internal/domain/entities"
+	"base-rest-api/internal/domain/entities"
 
 	"github.com/google/uuid"
 )

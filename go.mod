@@ -1,4 +1,4 @@
-module base-rest-app
+module base-rest-api
 
 go 1.24.4
 

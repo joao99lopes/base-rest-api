@@ -1,8 +1,8 @@
 package interfaces
 
 import (
-	"base-rest-app/internal/application/command"
-	"base-rest-app/internal/application/query"
+	"base-rest-api/internal/application/command"
+	"base-rest-api/internal/application/query"
 
 	"github.com/google/uuid"
 )

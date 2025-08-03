@@ -5,8 +5,8 @@ import (
 
 	"gorm.io/gorm"
 
-	"base-rest-app/internal/domain/entities"
-	"base-rest-app/internal/domain/repositories"
+	"base-rest-api/internal/domain/entities"
+	"base-rest-api/internal/domain/repositories"
 )
 
 type idempotencyRepository struct {

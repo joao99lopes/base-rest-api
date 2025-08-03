@@ -3,9 +3,9 @@ package rest
 import (
 	"net/http"
 
-	"base-rest-app/internal/application/interfaces"
-	"base-rest-app/internal/interface/api/rest/dto/mapper"
-	"base-rest-app/internal/interface/api/rest/dto/request"
+	"base-rest-api/internal/application/interfaces"
+	"base-rest-api/internal/interface/api/rest/dto/mapper"
+	"base-rest-api/internal/interface/api/rest/dto/request"
 
 	"github.com/google/uuid"
 	"github.com/labstack/echo/v4"

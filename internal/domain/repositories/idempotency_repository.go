@@ -3,7 +3,7 @@ package repositories
 import (
 	"context"
 
-	"base-rest-app/internal/domain/entities"
+	"base-rest-api/internal/domain/entities"
 )
 
 type IdempotencyRepository interface {

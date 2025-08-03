@@ -1,8 +1,8 @@
 package mapper
 
 import (
-	"base-rest-app/internal/application/common"
-	"base-rest-app/internal/domain/entities"
+	"base-rest-api/internal/application/common"
+	"base-rest-api/internal/domain/entities"
 )
 
 func NewUserResultFromValidatedEntity(seller *entities.ValidatedUser) *common.UserResult {

@@ -5,12 +5,12 @@ import (
 	"encoding/json"
 	"errors"
 
-	"base-rest-app/internal/application/command"
-	"base-rest-app/internal/application/interfaces"
-	"base-rest-app/internal/application/mapper"
-	"base-rest-app/internal/application/query"
-	"base-rest-app/internal/domain/entities"
-	"base-rest-app/internal/domain/repositories"
+	"base-rest-api/internal/application/command"
+	"base-rest-api/internal/application/interfaces"
+	"base-rest-api/internal/application/mapper"
+	"base-rest-api/internal/application/query"
+	"base-rest-api/internal/domain/entities"
+	"base-rest-api/internal/domain/repositories"
 
 	"github.com/google/uuid"
 )

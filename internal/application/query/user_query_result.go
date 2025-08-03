@@ -1,6 +1,6 @@
 package query
 
-import "base-rest-app/internal/application/common"
+import "base-rest-api/internal/application/common"
 
 type UserQueryResult struct {
 	Result *common.UserResult
